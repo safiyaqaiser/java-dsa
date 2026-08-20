@@ -336,6 +336,24 @@ public class Main {
     }
 }
 
+17ublic class Main {
+    public static void main(String[] args) {
+        String s="rur";
+
+        int l=0;
+        int r=s.length()-1;
+
+            if(s.charAt(l)== s.charAt(r)){
+                System.out.println("pallindrom");
+            }
+            else{
+                System.out.println("no");
+            }
+        }
+
+    }
+
+
 
 
 
