@@ -317,6 +317,25 @@ public class Main {
 
     }
 }
+16 reverse a string 
+ public class Main {
+    public static void main(String[] args) {
+        String s="hello";
+        char[] a=s.toCharArray();//convert string into char for easy swapping 
+        int l=0;
+        int r=s.length()-1;
+        while(l<r) {
+            char temp = a[l];
+            a[l] = a[r];
+            a[r] = temp;
+            l++;
+            r--;
+
+        }
+        System.out.println(new String(a));//convert char back into the string 
+    }
+}
+
 
 
 
